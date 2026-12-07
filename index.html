@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>储鑫 Chu Xin · Academic Homepage</title>
+<meta name="description" content="储鑫 Chu Xin, PhD student at Dankook University. Computer vision, 3D hand pose, human action understanding.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+
+<!-- ============ 左侧：个人介绍 ============ -->
+<aside class="sidebar">
+  <img class="avatar" src="assets/img/avatar.svg" alt="储鑫">
+  <h1>储鑫 <span>Chu Xin</span></h1>
+  <p class="role">博士研究生 · 檀国大学人工智能融合</p>
+  <ul class="contact">
+    <li>✉ <a href="mailto:1126182955@qq.com">1126182955@qq.com</a></li>
+    <li>🎓 <a href="#">Google Scholar</a></li>
+    <li>💻 <a href="https://github.com/cislab-web">GitHub</a></li>
+    <li>📍 Dankook University, Korea</li>
+  </ul>
+
+  <h2>教育背景</h2>
+  <ul class="timeline">
+    <li><b>檀国大学</b>（韩国）<em>2024.04 – 2027.01（预计）</em>人工智能融合，硕博连读<br><small>导师：Younggeun Choi 教授</small></li>
+    <li><b>檀国大学</b>（韩国）<em>2022.03 – 2024.03</em>人工智能融合，硕博连读<br><small>导师：Kyoungshin Park 教授</small></li>
+    <li><b>釜山大学</b>（韩国）<em>2016.03 – 2021.12</em>计算机信息工学，本科</li>
+  </ul>
+
+  <h2>研究方向</h2>
+  <div class="chips">
+    <span>3D 手部姿态估计</span><span>手–物交互</span><span>人体行为识别</span>
+    <span>细粒度视觉感知</span><span>多模态学习</span><span>具身智能</span>
+  </div>
+
+  <h2>荣誉奖励</h2>
+  <ul class="plain">
+    <li>檀国大学全额奖学金，连续四年（2022–2025）</li>
+    <li>檀国大学 BeAR+ 奖学金（2,000,000 KRW）· 2025</li>
+    <li>ICAN 学术会议海报发表鼓励奖 · 2024</li>
+  </ul>
+
+  <h2>主修课程</h2>
+  <p class="small">线性代数、概率论、操作系统、计算机网络、数据结构与算法、机器学习与模式识别、深度学习、强化学习、生成模型、增强现实、分布式深度学习、MLOps 等。</p>
+</aside>
+
+<!-- ============ 中间：论文 / 项目 ============ -->
+<main class="main">
+  <nav class="topnav">
+    <a href="#about">简介</a><a href="#publications">论文</a><a href="#patents">专利</a><a href="#projects">项目</a><a href="#teaching">教学</a>
+  </nav>
+
+  <section id="about">
+    <h2>关于我</h2>
+    <p>我是檀国大学人工智能融合专业的博士研究生，研究聚焦<b>计算机视觉与深度学习</b>：三维人体与手部姿态估计、细粒度视觉感知、手–物交互理解，以及多模态与具身智能。博士论文题目：<b>面向细粒度手–物交互理解的腕戴式近场视觉感知研究</b>。</p>
+    <div class="stats">
+      <div><b>4</b><span>第一作者已发表</span></div>
+      <div><b>2</b><span>第一作者在审</span></div>
+      <div><b>2</b><span>合作论文</span></div>
+      <div><b>2</b><span>专利申请</span></div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>论文 Publications</h2>
+    <div class="filters">
+      <button class="on" data-f="all">全部</button>
+      <button data-f="first">第一作者</button>
+      <button data-f="co">合作论文</button>
+    </div>
+
+    <!-- 每篇论文：改 img / 标题 / 作者 / 链接即可。链接为 # 的按钮可删除 -->
+    <article class="paper" data-t="first">
+      <img src="assets/img/p4.svg" alt="">
+      <div>
+        <span class="venue v-top">WACV 2027</span>
+        <h3>WristHOI: A Dual Wrist-mounted Dataset for Contact-aware Hand–Object Interaction</h3>
+        <p class="authors"><b>Chu Xin</b>, J. Sung, C. Kim, S. Cho, E. Choi, J. Lee, Y. Choi*</p>
+        <p class="note">韩国信息科学学会认定优秀学术会议</p>
+        <p class="links"><a href="#">PDF</a><a href="#">arXiv</a><a href="#">Code</a><a href="#">Project</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="first">
+      <img src="assets/img/p5.svg" alt="">
+      <div>
+        <span class="venue v-sub">Under review</span>
+        <h3>DuoWrist: 3D Hand Reconstruction from Dual Wrist-Mounted Views</h3>
+        <p class="authors"><b>Chu Xin</b>, J. Sung, C. Kim, S. Cho, E. Choi, J. Lee, Y. Choi*</p>
+        <p class="note">SCI 期刊投稿中</p>
+        <p class="links"><a href="#">PDF</a><a href="#">Project</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="first">
+      <img src="assets/img/p1.svg" alt="">
+      <div>
+        <span class="venue v-top">Scientific Reports 2026</span>
+        <h3>Structural Guidance Enhances Attention Networks for Multi-dimensional Facial Skin Quality Assessment</h3>
+        <p class="authors"><b>Chu Xin</b>, C. Kim, S.J. Bai, Y. Song, J. Sung, Y. Choi*</p>
+        <p class="note">JCR Q1 · 中科院三区 · IF 5.6</p>
+        <p class="links"><a href="#">PDF</a><a href="#">DOI</a><a href="#">Code</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="first">
+      <img src="assets/img/p2.svg" alt="">
+      <div>
+        <span class="venue v-top">Electronics 2024</span>
+        <h3>Enhancing Human Action Recognition with 3D Skeleton Data: A Comprehensive Study of Deep Learning and Data Augmentation</h3>
+        <p class="authors"><b>Chu Xin</b>, S. Kim, Y. Cho, K.S. Park*</p>
+        <p class="note">JCR Q1 · 中科院三区 · IF 2.9</p>
+        <p class="links"><a href="#">PDF</a><a href="#">DOI</a><a href="#">Code</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="first">
+      <img src="assets/img/p3.svg" alt="">
+      <div>
+        <span class="venue v-mid">ACM BCB 2023</span>
+        <h3>A Comparison of Machine Learning Models with Data Augmentation Techniques for Skeleton-based Human Action Recognition</h3>
+        <p class="authors"><b>Chu Xin</b>, S. Kim, K.S. Park*</p>
+        <p class="note">韩国信息科学学会认定优秀学术会议</p>
+        <p class="links"><a href="#">PDF</a><a href="#">DOI</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="first">
+      <img src="assets/img/p6.svg" alt="">
+      <div>
+        <span class="venue v-sub">Under review</span>
+        <h3>Two-stage Machine-learning Surrogate Framework for Inverse Design of Thickness Uniformity in 300 mm Wafer Copper Electrodeposition</h3>
+        <p class="authors"><b>Chu Xin</b>, S.J. Bai, et al.</p>
+        <p class="note">SCI 期刊投稿中</p>
+        <p class="links"><a href="#">PDF</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="co">
+      <img src="assets/img/p7.svg" alt="">
+      <div>
+        <span class="venue v-top">BMVC 2026</span>
+        <h3>SMART: MLLM-guided Temporal Alignment for Unifying Sign Language Recognition and Spotting</h3>
+        <p class="authors">E. Choi, J. Sung, S. Cho, <b>Chu Xin</b>, Y. Choi*</p>
+        <p class="note">已录用 · 第四作者 · CCF-C</p>
+        <p class="links"><a href="#">PDF</a><a href="#">arXiv</a><a href="#">Code</a></p>
+      </div>
+    </article>
+
+    <article class="paper" data-t="co">
+      <img src="assets/img/p8.svg" alt="">
+      <div>
+        <span class="venue v-sub">AAAI 2027 · Under review</span>
+        <h3>Context-Aware Autoregressive Diffusion for Gloss-Wise Sign Language Production</h3>
+        <p class="authors">J. Sung, B. Kim, H.J. Chang, C. Kim, S.-I. Choi, Y. Choi*</p>
+        <p class="note">在审 · 第二作者 · CCF-A</p>
+        <p class="links"><a href="#">PDF</a></p>
+      </div>
+    </article>
+    <p class="small">* 通讯作者</p>
+  </section>
+
+  <section id="patents">
+    <h2>专利 Patents</h2>
+    <div class="cards">
+      <div class="card"><span class="venue v-mid">韩国发明专利申请</span><h3>Method and Apparatus for Skin Quality Assessment</h3><p>皮肤质量评估方法及装置 · 申请号 10-2025-0166725 · 2025<br>S.J. Bai, 储鑫 等</p></div>
+      <div class="card"><span class="venue v-top">PCT 国际专利申请</span><h3>Method and Apparatus for Hand Pose Estimation</h3><p>手部姿态估计方法及装置 · 申请号 PCT/KR2025/022376 · 2025<br>Y. Choi, 储鑫 等</p></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>科研项目 Projects</h2>
+    <div class="cards">
+      <div class="card"><span class="venue v-top">主要参与 · NRF</span><h3>基于轻量化手部姿态估计模型的可穿戴相机 VR 接口开发</h3><p>R-2024-00236 · 2024.03 – 2025.02<br>负责手部姿态估计模型设计与训练，完成多视角 RGB-D 相机标定与手部数据采集。</p></div>
+      <div class="card"><span class="venue v-top">主要参与 · NRF</span><h3>基于人脸识别技术的皮肤护理系统开发</h3><p>R-2024-00781 · 2024.05 – 2024.08<br>负责面部皮肤质量评估网络设计，实现多维皮肤状态的量化评估。</p></div>
+      <div class="card"><span class="venue v-top">主要参与 · IITP</span><h3>面向社会弱势群体的多模态与跨模态 AI 日常生活辅助技术开发</h3><p>R-2024-00986 · 2024.07 – 2026.12<br>负责视觉行为理解与多模态感知模块研发。</p></div>
+      <div class="card"><span class="venue v-sub">参与 · IITP</span><h3>下一代医疗 AI 诊断系统研究教育课程开发及运营</h3><p>R-2025-00085 · 2024.09 – 2026.08</p></div>
+      <div class="card"><span class="venue v-sub">参与 · IITP</span><h3>基于大数据的分布式深度学习平台研究教育课程开发及运营</h3><p>R-2025-00160 · 2025.01 – 2026.08</p></div>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>教学经历 Teaching</h2>
+    <div class="cards">
+      <div class="card"><span class="venue v-mid">课程助教 · 檀国大学</span><h3>人机交互 Human–Computer Interaction</h3><p>2022.09 – 2025.08 · 本科生约 20 人/学期<br>C# 与 GUI 交互编程：OOP、Windows Forms、GDI+、XML 序列化与多线程。</p></div>
+      <div class="card"><span class="venue v-mid">课程助教 · 檀国大学</span><h3>Unity 图形学编程</h3><p>2023.03 – 2025.08 · 本科生约 20 人/学期<br>几何变换、光照与 Shader、物理碰撞、Mesh 及骨骼动画。</p></div>
+      <div class="card"><span class="venue v-mid">课程助教 · 檀国大学</span><h3>创意性工学设计</h3><p>2024.03 – 2025.03 · 本科生约 40 人/学期<br>Arduino 嵌入式实验：电路、传感器、执行器与微控制器。</p></div>
+    </div>
+  </section>
+
+  <footer>© 2026 Chu Xin</footer>
+</main>
+</div>
+
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.paper').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.t===b.dataset.f));
+});
+</script>
+</body>
+</html>

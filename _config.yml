@@ -1,9 +1,0 @@
-remote_theme: pages-themes/minimal@v0.2.0
-plugins:
-  - jekyll-remote-theme
-
-title: 储鑫 Chu Xin
-description: 檀国大学 人工智能融合 博士研究生 · 计算机视觉 / 3D手部姿态估计 / 人体行为理解
-# logo: /assets/img/avatar.jpg   # 放入你的照片后取消注释
-show_downloads: false
-lang: zh-CN
