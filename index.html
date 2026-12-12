@@ -221,6 +221,9 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
   document.querySelectorAll('.paper').forEach(p=>p.hidden=!(b.dataset.f==='all'||p.dataset.t===b.dataset.f));
 });
+const lb=document.createElement('div');lb.className='lb';lb.hidden=true;lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+document.querySelectorAll('.paper img').forEach(i=>i.onclick=()=>{lb.firstChild.src=i.src;lb.hidden=false});
+lb.onclick=()=>lb.hidden=true;document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true});
 </script>
 </body>
 </html>
